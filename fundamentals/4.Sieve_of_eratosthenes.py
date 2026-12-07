@@ -23,7 +23,7 @@ def sieve(n):
     is_prime_list[0] = is_prime_list[1] = False
 
     p = 2
-    while p*p < n:
+    while p*p <= n:
         if isPrime(p):
             j = p*p
             while j <= n:
