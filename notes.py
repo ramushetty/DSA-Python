@@ -28,8 +28,47 @@
 # shift operators
 # left shift --- shift to left (multiplication)
 # 110  << 1  => 1100  (6*2 = 12) 
+# x << k = x * 2^k
 
 # right shift - division
 # 110 >> 1 => 011  (6/2 = 3)
+# x >> k = x / 2^k 
 
 # given position is set or not ==> num & (1 << (position-1))
+
+# check if i bit is set  -----( n >> i ) & 1 
+# set bit i to 1 ----- n | (1 << i)
+# clear bit i to 0 ------- n & ~(1 << i)
+# toggle bit i ------- n ^ (1 << i)
+# clear lowest set bit ------ n & (n-1)
+# isolate lowest set bit --------- n & (-n)
+# is n odd ------- n & 1
+# is n a power of two -----  n > 0 && (n & (n-1)) == 0
+
+# -5 
+# 2 's complement
+
+# 1 's complement
+#   00000101   (+5)
+#   11111010   (invert bits)
+  
+# add 1  
+#   11111010
+# + 00000001
+# ----------
+#   11111011
+
+#   n  = 00000101
+#  -n  = 11111011
+
+#   00000101
+# & 11111011
+# ----------
+#   00000001
+# 1101(least sb or right most bit)
+# 1(msb or left most bit)101
+
+
+# +===========================================================
+# when ever there is options in the question you can understand we can use recurssion 
+
